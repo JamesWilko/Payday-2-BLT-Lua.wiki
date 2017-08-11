@@ -1,0 +1,1 @@
+Documentation on the Payday 2 BLT can be found on the project's [main GitHub wiki](https://github.com/JamesWilko/Payday-2-BLT/wiki).
